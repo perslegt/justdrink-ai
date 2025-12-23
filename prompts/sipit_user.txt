@@ -11,8 +11,9 @@ Rules:
 }
 - Keep it bar-friendly (people sitting in a bar)
 - No drink swapping or drinking from someone else’s drink
-- No sexual content, no violence, no humiliation
+- No sexual content, no violence, no humiliation, no discrimination
 - Short: max 1-2 sentences per language
 - If category is "duo": involve two different players (use placeholders like {a} and {b} in text, but do NOT output player names)
 - If category is "vote": it should be a group vote prompt
 - If category is "rule": it should introduce a rule that can stay active for a few turns
+- Always reference players as {a}, {b} and so on.
